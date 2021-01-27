@@ -10,18 +10,18 @@ Since this is static website, most updates will be purely changes to the markdow
 ### Code
 Changes to other aspects of the site, like the html templates, javascript, sass source files, or ruby code should go into a development branch with a name like `dev/<meaningful-name-describing-change>`. These branches can then be merged into `main` once they're functional.
 
-## [Versioning](/versioning)
+## [Versioning](/AwdeTeam/awdeteam.github.io/wiki/Versioning)
 This site is using a peculiar idiomatic versioning practice that refers to the AWDE group as a whole rather than the specific code running the website.
 
-## Common Procedures
-Here are a few common activities that will need to be performed.
+## Procedures
+Here are some written procedures for common actions
 
   + Create
-    + [A group](/procedures/create-group)
-    + A project
-    + An event
-  + Edit a project, group, or event
+    + [A group](/AwdeTeam/awdeteam.github.io/wiki/Create-Group)
+    + [A project](/AwdeTeam/awdeteam.github.io/wiki/Create-Project)
+    + [An event](/AwdeTeam/awdeteam.github.io/wiki/Create-Group)
+  + [Edit a project, group, or event](/AwdeTeam/awdeteam.github.io/wiki/Edit)
   + Archive
-    + A group
-    + A project
-    + An event
+    + [A group](/AwdeTeam/awdeteam.github.io/wiki/Archive-Group)
+    + [A project](/AwdeTeam/awdeteam.github.io/wiki/Archive-Project)
+    + [An event](/AwdeTeam/awdeteam.github.io/wiki/Archive-Event)
